@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1520" width="2200" height="1520">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c83ff"/></marker><marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#35d0ba"/></marker></defs>
+<rect width="2200" height="1520" fill="#0a0c16"/>
+<text x="1100" y="70.0" fill="#ffffff" font-size="40" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">智镜 3D — 全栈 B/S 系统总体架构图</text>
+<text x="1100" y="110.7" fill="#8f9bc2" font-size="22" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">ZhiJing 3D Online Storyboard &amp; Camera Previsualization Platform Architecture</text>
+<rect x="70" y="150" width="2060" height="210" rx="16" fill="#13172b" stroke="#5c64d8" stroke-width="2"/>
+<rect x="90" y="166" width="110" height="34" rx="8" fill="#5c64d8"/>
+<text x="145" y="188.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">表现层</text>
+<text x="218" y="190.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 用户表现层 (React 19 SPA + 原生 HTML5 Dialog)</text>
+<rect x="92" y="218" width="388" height="124" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="286" y="255.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">平台首页 HomePage</text>
+<text x="286" y="291.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">数据统计</text>
+<text x="286" y="319.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">五面板概览 · 入口引导</text>
+<rect x="498" y="218" width="388" height="124" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="692" y="255.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模板广场 TemplatesPage</text>
+<text x="692" y="299.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">分类检索 · 一键实例化工程</text>
+<rect x="904" y="218" width="388" height="124" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1098" y="255.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">项目与归档 ProjectsPage</text>
+<text x="1098" y="291.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">CRUD</text>
+<text x="1098" y="319.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">缩略图 · 导出历史管理</text>
+<rect x="1310" y="218" width="388" height="124" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1504" y="255.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3D 工作台 StudioPage</text>
+<text x="1504" y="291.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">五面板布局</text>
+<text x="1504" y="319.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">云端保存 (Ctrl+S)</text>
+<rect x="1716" y="218" width="388" height="124" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1910" y="255.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">光学指南与认证弹窗</text>
+<text x="1910" y="291.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">FOV/DOF 科普</text>
+<text x="1910" y="319.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">AuthDialog</text>
+<line x1="940" y1="360" x2="940" y2="406" stroke="#7c83ff" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1260" y1="410" x2="1260" y2="364" stroke="#35d0ba" stroke-width="3" marker-end="url(#arrow-teal)"/>
+<rect x="70" y="410" width="2060" height="250" rx="16" fill="#121c29" stroke="#2ca897" stroke-width="2"/>
+<rect x="90" y="426" width="110" height="34" rx="8" fill="#2ca897"/>
+<text x="145" y="448.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">渲染层</text>
+<text x="218" y="450.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 三维渲染与光学引擎层 (Three.js 0.170 模块化引擎)</text>
+<rect x="92" y="478" width="388" height="164" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="286" y="515.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SceneEngine &amp; ObjectLib</text>
+<text x="286" y="551.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">WebGL 场景 · 灯光</text>
+<text x="286" y="579.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">12 类道具 · PNG 导出</text>
+<rect x="498" y="478" width="388" height="164" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="692" y="515.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CameraRig &amp; Viewfinder</text>
+<text x="692" y="551.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">多机位视锥体</text>
+<text x="692" y="579.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">对焦手柄 · PiP 实时监视</text>
+<rect x="904" y="478" width="388" height="164" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1098" y="515.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ActorRig &amp; PathSystem</text>
+<text x="1098" y="551.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">角色调度关键帧</text>
+<text x="1098" y="579.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">K 帧轨迹 · 幽灵虚影</text>
+<rect x="1310" y="478" width="388" height="164" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1504" y="515.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GizmoSystem &amp; RayPicker</text>
+<text x="1504" y="551.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">W/E/R 三轴变换</text>
+<text x="1504" y="579.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">射线拾取 · 右键菜单</text>
+<rect x="1716" y="478" width="388" height="164" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1910" y="515.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">calc.ts 光学数学模型</text>
+<text x="1910" y="551.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">8–300mm 焦距</text>
+<text x="1910" y="579.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">7 种画幅 · FOV/DOF 实时解算</text>
+<line x1="940" y1="660" x2="940" y2="706" stroke="#7c83ff" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1260" y1="710" x2="1260" y2="664" stroke="#35d0ba" stroke-width="3" marker-end="url(#arrow-teal)"/>
+<rect x="70" y="710" width="2060" height="190" rx="16" fill="#17172b" stroke="#7c83ff" stroke-width="2"/>
+<rect x="90" y="726" width="110" height="34" rx="8" fill="#7c83ff"/>
+<text x="145" y="748.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">状态通信</text>
+<text x="218" y="750.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 前端状态管理与接口通信层 (Zustand + REST Client)</text>
+<rect x="92" y="778" width="660" height="104" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="422" y="815.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">usePlannerStore (Zustand)</text>
+<text x="422" y="851.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">单一数据源</text>
+<text x="422" y="879.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">50 步 Snapshot 撤销/重做栈</text>
+<rect x="770" y="778" width="660" height="104" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1100" y="815.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">InputManager / OutputManager</text>
+<text x="1100" y="851.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">宿主工程导入导出</text>
+<text x="1100" y="879.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">事件总线解耦</text>
+<rect x="1448" y="778" width="660" height="104" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1778" y="815.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">services/api.ts</text>
+<text x="1778" y="851.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">HTTP 请求封装</text>
+<text x="1778" y="879.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">Bearer JWT 自动注入</text>
+<line x1="810" y1="900" x2="810" y2="946" stroke="#7c83ff" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1390" y1="950" x2="1390" y2="904" stroke="#35d0ba" stroke-width="3" marker-end="url(#arrow-teal)"/>
+<text x="1100" y="924.45" fill="#cbd5e1" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">HTTP/JSON + Bearer JWT 双向交互 (/api/*)</text>
+<rect x="70" y="950" width="2060" height="220" rx="16" fill="#1c182c" stroke="#a78bfa" stroke-width="2"/>
+<rect x="90" y="966" width="110" height="34" rx="8" fill="#a78bfa"/>
+<text x="145" y="988.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">服务层</text>
+<text x="218" y="990.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4. 后端应用服务层 (Node.js 24 + Express 4 RESTful API)</text>
+<rect x="92" y="1018" width="388" height="134" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="286" y="1055.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">auth.mjs 鉴权中间件</text>
+<text x="286" y="1091.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">scrypt 加盐哈希</text>
+<text x="286" y="1119.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">HS256 JWT 签发校验</text>
+<rect x="498" y="1018" width="388" height="134" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="692" y="1055.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">authRoutes (/api/auth)</text>
+<text x="692" y="1091.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">注册 · 登录</text>
+<text x="692" y="1119.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">自动初始化工程 · 资料修改</text>
+<rect x="904" y="1018" width="388" height="134" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1098" y="1055.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">templateRoutes (/api/templates)</text>
+<text x="1098" y="1091.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">公开列表筛选</text>
+<text x="1098" y="1119.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">计数递增 · 事务实例化</text>
+<rect x="1310" y="1018" width="388" height="134" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1504" y="1055.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">projectRoutes (/api/projects)</text>
+<text x="1504" y="1091.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">增删改查</text>
+<text x="1504" y="1119.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">复制 · 多用户严格数据隔离</text>
+<rect x="1716" y="1018" width="388" height="134" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1910" y="1055.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">exportRoutes (/api/exports)</text>
+<text x="1910" y="1099.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">JSON / Prompt / PNG 导出记录归档</text>
+<line x1="940" y1="1170" x2="940" y2="1216" stroke="#7c83ff" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1260" y1="1220" x2="1260" y2="1174" stroke="#35d0ba" stroke-width="3" marker-end="url(#arrow-teal)"/>
+<rect x="70" y="1220" width="2060" height="230" rx="16" fill="#141f24" stroke="#35d0ba" stroke-width="2"/>
+<rect x="90" y="1236" width="110" height="34" rx="8" fill="#35d0ba"/>
+<text x="145" y="1258.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">数据层</text>
+<text x="218" y="1260.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">5. 关系型数据持久化层 (SQLite WAL 模式 · 外键级联)</text>
+<rect x="92" y="1288" width="388" height="144" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="286" y="1325.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">users 用户表</text>
+<text x="286" y="1369.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">账号凭证 · 昵称与简介</text>
+<rect x="498" y="1288" width="388" height="144" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="692" y="1325.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">templates 模板表</text>
+<text x="692" y="1369.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">6 套场景运镜预设 · 使用计数</text>
+<rect x="904" y="1288" width="388" height="144" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1098" y="1325.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">projects 项目表</text>
+<text x="1098" y="1361.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">工程元数据</text>
+<text x="1098" y="1389.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">缩略图 · 完整 JSON</text>
+<rect x="1310" y="1288" width="388" height="144" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1504" y="1325.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">project_shots 镜头表</text>
+<text x="1504" y="1369.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">机位焦距/光圈/坐标明细索引</text>
+<rect x="1716" y="1288" width="388" height="144" rx="10" fill="#0d101c" stroke="#2d3556" stroke-width="1"/>
+<text x="1910" y="1325.0" fill="#dbe4ff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">export_records 归档表</text>
+<text x="1910" y="1361.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">导出文件名</text>
+<text x="1910" y="1389.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">类型 · 内容摘要</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1500" width="2200" height="1500">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c83ff"/></marker><marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#35d0ba"/></marker></defs>
+<rect width="2200" height="1500" fill="#0a0c16"/>
+<text x="1100" y="66.3" fill="#ffffff" font-size="38" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">智镜 3D — UI/UX 设计规范与五面板工作台线框原型稿</text>
+<text x="1100" y="105.85" fill="#8f9bc2" font-size="21" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">Design System Tokens · Information Architecture · 5-Panel 3D Studio Wireframe</text>
+<rect x="70" y="140" width="2060" height="320" rx="14" fill="#111424" stroke="#31385e" stroke-width="2"/>
+<text x="100" y="182.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">一、视觉设计系统规范 (Design System · 暗色电影工业风)</text>
+<rect x="100" y="212" width="265" height="96" rx="10" fill="#090A12" stroke="#475569" stroke-width="1"/>
+<text x="116" y="245.0" fill="#ffffff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#090A12</text>
+<text x="116" y="272.75" fill="#ffffff" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Canvas Base</text>
+<text x="110" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">主画布底色</text>
+<rect x="385" y="212" width="265" height="96" rx="10" fill="#121422" stroke="#475569" stroke-width="1"/>
+<text x="401" y="245.0" fill="#ffffff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#121422</text>
+<text x="401" y="272.75" fill="#ffffff" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Surface L1</text>
+<text x="395" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">卡片与面板</text>
+<rect x="670" y="212" width="265" height="96" rx="10" fill="#1F233B" stroke="#475569" stroke-width="1"/>
+<text x="686" y="245.0" fill="#ffffff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#1F233B</text>
+<text x="686" y="272.75" fill="#ffffff" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Elevated L2</text>
+<text x="680" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">悬浮交互层</text>
+<rect x="955" y="212" width="265" height="96" rx="10" fill="#7C83FF" stroke="#475569" stroke-width="1"/>
+<text x="971" y="245.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#7C83FF</text>
+<text x="971" y="272.75" fill="#090a12" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Primary Accent</text>
+<text x="965" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">品牌主强调色</text>
+<rect x="1240" y="212" width="265" height="96" rx="10" fill="#35D0BA" stroke="#475569" stroke-width="1"/>
+<text x="1256" y="245.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#35D0BA</text>
+<text x="1256" y="272.75" fill="#090a12" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Teal Status</text>
+<text x="1250" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同步/成功青</text>
+<rect x="1525" y="212" width="265" height="96" rx="10" fill="#FBBF24" stroke="#475569" stroke-width="1"/>
+<text x="1541" y="245.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#FBBF24</text>
+<text x="1541" y="272.75" fill="#090a12" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Amber Warn</text>
+<text x="1535" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未保存警示</text>
+<rect x="1810" y="212" width="265" height="96" rx="10" fill="#F87171" stroke="#475569" stroke-width="1"/>
+<text x="1826" y="245.0" fill="#090a12" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">#F87171</text>
+<text x="1826" y="272.75" fill="#090a12" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Danger Red</text>
+<text x="1820" y="333.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">删除危险提示</text>
+<rect x="100" y="362" width="620" height="76" rx="10" fill="#0b0d17" stroke="#262c47" stroke-width="1"/>
+<text x="120" y="390.15" fill="#dbe4ff" font-size="19" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">字体层级：PingFang SC / 系统无衬线</text>
+<text x="120" y="417.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">H1 主标题 28–44px · 卡片标题 16–18px · 正文 14px · 面板参数 12–13px</text>
+<rect x="745" y="362" width="660" height="76" rx="10" fill="#0b0d17" stroke="#262c47" stroke-width="1"/>
+<text x="765" y="390.15" fill="#dbe4ff" font-size="19" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">原生无障碍规范 (Modern Web Guidance)</text>
+<text x="765" y="417.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">原生 &lt;dialog&gt; + closedby='any' · :user-invalid 交互后校验 · autocomplete</text>
+<rect x="1430" y="362" width="670" height="76" rx="10" fill="#0b0d17" stroke="#262c47" stroke-width="1"/>
+<text x="1450" y="390.15" fill="#dbe4ff" font-size="19" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">信息架构 (5 核心视图)</text>
+<text x="1450" y="417.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">首页 (/) → 模板广场 (#/templates) → 我的项目 (#/projects) → 工作台 (#/studio/:id)</text>
+<rect x="70" y="495" width="2060" height="945" rx="14" fill="#0f1220" stroke="#5c64d8" stroke-width="2"/>
+<text x="100" y="533.4" fill="#ffffff" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">二、核心 3D 分镜工作台五面板原型线框图 (StudioPage · 100vh 全屏布局)</text>
+<rect x="100" y="559" width="2000" height="62" rx="8" fill="#15192e" stroke="#3b426b" stroke-width="1"/>
+<text x="120" y="592.3" fill="#cbd5e1" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">← 返回项目列表</text>
+<text x="330" y="593.15" fill="#ffffff" font-size="19" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短片第一场：咖啡馆重逢正反打 (可点击重命名)</text>
+<rect x="860" y="573" width="110" height="34" rx="6" fill="#252b4f"/>
+<text x="915" y="592.6" fill="#bcc2ff" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">机位: 2</text>
+<rect x="984" y="573" width="110" height="34" rx="6" fill="#153335"/>
+<text x="1039" y="592.6" fill="#6bf0dc" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">角色: 2</text>
+<text x="1710" y="591.45" fill="#35d0ba" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">[SYNC] 已同步云端</text>
+<rect x="1875" y="570" width="208" height="40" rx="8" fill="#6366f1"/>
+<text x="1979" y="592.45" fill="#ffffff" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">保存到云端 (Ctrl+S)</text>
+<rect x="100" y="633" width="2000" height="58" rx="8" fill="#131629" stroke="#33395e" stroke-width="1"/>
+<text x="120" y="665.3" fill="#dbe4ff" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">A 区 · 顶部工具栏：模式 [选择/放置/移动/旋转]  |  工具 [摄像机/物体/灯光/路径]  |  撤销/重做  |  网格/坐标轴</text>
+<rect x="1970" y="644" width="112" height="36" rx="6" fill="#282e52" stroke="#6366f1" stroke-width="1"/>
+<text x="2026" y="665.45" fill="#ffffff" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">导出弹窗</text>
+<rect x="100" y="703" width="340" height="510" rx="10" fill="#14182b" stroke="#33395e" stroke-width="1"/>
+<text x="120" y="738.0" fill="#989fff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B 区 · 左侧资源侧栏 (260px)</text>
+<text x="120" y="771.45" fill="#cbd5e1" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">Tab: [机位] [物体] [场景] [角色]</text>
+<rect x="120" y="799" width="300" height="86" rx="8" fill="#1b203a" stroke="#6366f1" stroke-width="1"/>
+<text x="136" y="830.3" fill="#ffffff" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CAM-01 主景正打 (已选中)</text>
+<text x="136" y="860.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">50mm · f/2.8 · FOV 27.0°</text>
+<rect x="120" y="901" width="300" height="86" rx="8" fill="#181c30" stroke="#2e3556" stroke-width="1"/>
+<text x="136" y="932.3" fill="#e2e8f0" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">CAM-02 过肩特写</text>
+<text x="136" y="962.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">85mm · f/1.8 · FOV 16.1°</text>
+<text x="120" y="1036.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">• 支持一键添加摄像机 / 角色</text>
+<text x="120" y="1068.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">• 支持 12 种道具点击放置地面</text>
+<text x="120" y="1100.6" fill="#94a3b8" font-size="16" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">• 支持 5 套内置布景快速切换</text>
+<rect x="452" y="703" width="1246" height="510" rx="10" fill="#090b14" stroke="#4f56c9" stroke-width="2"/>
+<text x="474" y="738.0" fill="#ffffff" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C 区 · 中央 Three.js 实时 3D 视口 (自适应弹性填充)</text>
+<line x1="572" y1="1123" x2="1538" y2="1123" stroke="#1f2544" stroke-width="2"/>
+<line x1="652" y1="1023" x2="1478" y2="1023" stroke="#1f2544" stroke-width="2"/>
+<text x="995" y="953.4" fill="#cbd5e1" font-size="24" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">[CAM-01 机位]  ──────&gt;  [角色目标]</text>
+<text x="995" y="998.3" fill="#7682a1" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">三轴 Gizmo (W/E/R) · 射线拾取 · 右键快捷菜单 · K 帧幽灵虚影</text>
+<rect x="1348" y="723" width="330" height="210" rx="10" fill="#111524" stroke="#35d0ba" stroke-width="2"/>
+<text x="1364" y="751.45" fill="#6bf0dc" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">取景监视器 (PiP 画中画)</text>
+<text x="1513" y="835.45" fill="#cbd5e1" font-size="17" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="middle">所选机位实时光学取景</text>
+<text x="1364" y="909.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">50mm · WS · 距角色 3.5m</text>
+<rect x="1710" y="703" width="390" height="510" rx="10" fill="#14182b" stroke="#33395e" stroke-width="1"/>
+<text x="1730" y="738.0" fill="#35d0ba" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D 区 · 右侧光学检查器 (300px)</text>
+<rect x="1728" y="771" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="796.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">镜头焦距 (mm)</text>
+<text x="2070" y="796.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">50mm [滑块]</text>
+<rect x="1728" y="831" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="856.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">传感器画幅</text>
+<text x="2070" y="856.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">Full Frame 36×24</text>
+<rect x="1728" y="891" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="916.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">光圈 / 对焦距</text>
+<text x="2070" y="916.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">f/2.8 · 3.6m</text>
+<rect x="1728" y="951" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="976.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">位置 XYZ (m)</text>
+<text x="2070" y="976.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">-2.4 / 1.45 / 2.8</text>
+<rect x="1728" y="1011" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="1036.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">旋转 Y/P/R (°)</text>
+<text x="2070" y="1036.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">-35 / -4 / 0</text>
+<rect x="1728" y="1071" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="1096.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">实时计算 FOV / DOF</text>
+<text x="2070" y="1096.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">27.0° · 景深 0.87m</text>
+<rect x="1728" y="1131" width="354" height="48" rx="6" fill="#0e1120" stroke="#262d4d" stroke-width="1"/>
+<text x="1740" y="1156.75" fill="#94a3b8" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">运镜预设</text>
+<text x="2070" y="1156.75" fill="#f1f5f9" font-size="15" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">推进 (Push) · 6s</text>
+<rect x="100" y="1225" width="2000" height="152" rx="10" fill="#14182b" stroke="#33395e" stroke-width="1"/>
+<text x="120" y="1258.0" fill="#fbbf24" font-size="20" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">E 区 · 底部时间轴与分镜编排面板 (165px)   |   Tab: [时间线]  [分镜表 3×3 / 5×5]  [关键帧列表]</text>
+<rect x="120" y="1287" width="1960" height="68" rx="8" fill="#0d101c" stroke="#262d4d" stroke-width="1"/>
+<text x="140" y="1324.3" fill="#cbd5e1" font-size="18" font-family="PingFang SC, STHeiti, Microsoft YaHei, sans-serif" text-anchor="start">▶ 播放 / 暂停     0:00.0 / 0:15.0     ────────●─────────────────────    + K帧记录</text>
+</svg>
